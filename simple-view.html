@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=20261130">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -29,11 +29,11 @@
             <span class="mark" aria-hidden="true">CB</span>
             <span class="wordmark-text">
                 <span class="wm-name">Charles Berg</span>
-                <span class="wm-sub">Accessibility UX &amp; Co&#8209;Design</span>
+                <span class="wm-sub">Design for everyone</span>
             </span>
         </a>
         <nav class="nav-desktop" aria-label="Primary">
-            <a href="work.html">Work</a>
+            <a href="work.html">Portfolio</a>
             <a href="field-notes.html">Field notes</a>
             <a href="services.html">Services</a>
             <a href="index.html#about">About</a>
@@ -45,7 +45,7 @@
     </div>
     <nav class="nav-mobile" id="nav-mobile" data-nav-mobile aria-label="Primary">
         <ul>
-            <li><a href="work.html">Work</a></li>
+            <li><a href="work.html">Portfolio</a></li>
             <li><a href="field-notes.html">Field notes</a></li>
             <li><a href="services.html">Services</a></li>
             <li><a href="index.html#about">About</a></li>
@@ -57,7 +57,7 @@
 <main id="main" tabindex="-1">
 
     <div class="cs-top wrap">
-        <p class="cs-back"><a href="index.html#work">&larr; Back to work</a></p>
+        <p class="cs-back"><a href="work.html">&larr; Back to portfolio</a></p>
     </div>
 
     <!-- ==================================================== CS HEADER -->
@@ -84,19 +84,19 @@
     <!-- ==================================================== CS BODY -->
     <div class="cs-body wrap">
 
-        <h2><span class="h-num">01 / Challenge</span>The Challenge</h2>
-        <p>Pixel was selling well in Japan — except to older adults. The assumption: a simpler phone. The research said something else entirely.</p>
+        <h2>The Challenge</h2>
+        <p>Pixel was selling well in Japan — except to older adults. And Google viewed older adults as a key to their success. We looked at both the accessibility menu and the setup wizard as vehicles to help address their needs.</p>
 
-        <h2><span class="h-num">02 / Research</span>Discovery &amp; Research</h2>
-        <p>Older adults in Japan weren't struggling with capability. They were struggling with confidence. Most attendees at the senior technology center were phone-literate. They used their phones regularly and well. What they wanted wasn't a simpler phone. They wanted reassurance. Sessions were full of "I did this — is that okay?" The answer was almost always yes. They just needed someone to confirm it.</p>
-        <p>One woman's story captured it. She loved the theater. She'd use her phone to browse what was playing, choose a show, map the route, make a restaurant reservation for after. But she wouldn't buy the tickets online. She'd walk to the local convenience store to do it in person. The phone wasn't the barrier. Trust in irreversible actions was. She didn't need a simpler phone. She needed a clearer one that didn't make her second-guess herself.</p>
-        <p>That reframed the brief. The goal wasn't to take the phone down. It was to make it legible, predictable, and safe at the moment of first use. And critically: older adults in Japan didn't think of themselves as disabled or in need of accommodation. They'd never seek out a setting labeled "Accessibility." Whatever I built had to feel like a mainstream choice, not a workaround.</p>
+        <h2>Discovery &amp; Research</h2>
+        <p>We observed that older adults in Japan weren't struggling with capability. Instead, they were struggling with confidence. Most attendees at the senior technology center we visited were phone-literate. Sessions were full of "I did this — is that okay?" The answer was almost always yes.</p>
+        <p>For example, we observed a woman who loved the theater and used her phone to browse what was playing, choose a show, map the route, make a restaurant reservation for after. At the center, however, she doubted her successful actions at every step.</p>
+        <p>The goal wasn't to simplify the phone. It was to make it legible, predictable, and safe at the moment of first use. And critically: older adults in Japan didn't think of themselves as disabled or in need of accommodation.</p>
         <figure><img src="assets/simpleview/userresearch.webp" alt="Photo of a focus group session with older adults in Japan, seated around a table discussing smartphone use" width="1720" height="968" loading="lazy"><figcaption><span class="fig-num">Fig. 01</span> — Focus groups in Japan. Phone-literate users asking for confidence, not less phone.</figcaption></figure>
 
-        <h2><span class="h-num">03 / Positioning</span>Designing Against Stigma</h2>
-        <p>The first version of Simple View lived inside the Accessibility menu. It was the obvious home, and it was wrong. The users who needed it most never found it. They didn't think of themselves as someone who needed accessibility features.</p>
-        <p>The naming created friction internally too. "Why Simple?" was a common reaction from dogfooders. The implication: calling something "simple" was condescending. That tension was real, and worth taking seriously. But it also confirmed what the research had shown. Any label that signaled "this is for people who struggle" was going to be avoided by the exact people we were designing for. The solution wasn't to rename Simple View. It was to reposition it: out of the workaround category, into the choice category.</p>
-        <p>The fix was to move Simple View into the main phone setup wizard. Present it as a standard option at the moment of first use, before any habits had formed and before the phone had established itself as something to navigate around. The setup wizard also let us pre-select a helpful set of home screen icons, reducing the blank-slate overwhelm of a new device from the very first screen.</p>
+        <h2>Designing Against Stigma</h2>
+        <p>The first version of Simple View was inside the Accessibility menu, which was the incorrect place.</p>
+        <p>The naming created friction internally too. "Why Simple?" was a common reaction from dogfooders, as calling something "simple" was assumed to be condescending. We saw that in research as well. Any label that signaled "this is for people who struggle" was going to be avoided by the exact people we were designing for. The solution wasn't to rename Simple View, but to reposition it out of the workaround category and into the choice category.</p>
+        <p>The fix was to move Simple View into the main phone setup wizard. Present it as a standard option at the moment of first use, before any habits had formed and before the phone had established itself as something to navigate around. The setup wizard also let us pre-select a set of home screen icons, reducing the blank-slate overwhelm of a new device from the very first screen.</p>
         <figure class="fig-dark fig-col2"><img src="assets/simpleview/simpleviewsettings.webp" alt="Android Accessibility settings menu showing Simple View buried among many other options" width="558" height="1243" loading="lazy"><figcaption><span class="fig-num">Fig. 02</span> — Simple View in its original home: buried in the Accessibility menu, behind labels older adults would never associate with themselves.</figcaption></figure>
 
         <div class="fig-2up">
@@ -107,8 +107,8 @@
         </div>
         <p class="cs-fignote" style="font-family:var(--mono);font-size:0.75rem;color:var(--muted);margin-top:var(--s2);">Out of Accessibility settings, into the setup wizard. A standard choice, not a special accommodation.</p>
 
-        <h2><span class="h-num">04 / Impact</span>Solution &amp; Impact</h2>
-        <p>Simple View itself isn't complicated: a clean home screen with large icons and text, 3-button navigation, an enhanced keyboard. What made it work wasn't the feature. It was where it lived: in the setup wizard, alongside the standard experience, with no stigma attached and no settings menu to excavate.</p>
+        <h2>Solution &amp; Impact</h2>
+        <p>The design of Simple View isn't complicated: a clean home screen with large icons and text, 3-button navigation, an enhanced keyboard. However, the new placement proved to be a success.</p>
         <p>At selected carrier retail locations outside Tokyo, conversion reached 80%. Store staff could hand a customer a phone in setup mode and let them choose Simple View themselves.</p>
         <div class="evo-grid two">
             <div class="evo-item">
@@ -131,8 +131,8 @@
             <cite>User Feedback</cite>
         </blockquote>
 
-        <h2><span class="h-num">05 / Forward</span>What I'd Take Forward</h2>
-        <p>The most important design decision on this project wasn't visual. It was placement. Where a feature lives shapes who feels permitted to use it. Putting Simple View in Accessibility signaled that only certain kinds of people should consider it. Putting it in setup made it a preference, not a concession.</p>
+        <h2>What I'd Take Forward</h2>
+        <p>The most important design decision was placement. Where a feature lives shapes who feels permitted to use it. Putting Simple View in Accessibility signaled that only certain kinds of people should consider it. Putting it in setup made it a preference, not a concession.</p>
         <p>The principle applies well beyond this project. When you design for a group that doesn't identify with the label you've given them, the solution is rarely the feature itself. It's removing the friction of self-identification between the user and the thing that would help them.</p>
         <p>This is the kind of design work I bring to consulting engagements. If you're working on a product where that gap exists, let's talk.</p>
 
@@ -149,12 +149,12 @@
                 <a class="more-item" href="magnifier.html">
                     <span class="m-name">Pixel Magnifier</span>
                     <span class="m-metric">4.8 stars / 154K MAU</span>
-                    <span class="case-desc" style="color: var(--muted); font-size: 0.9375rem;">The highest-rated Google-made app on Google Play, designed around how low-vision users hold the phone.</span>
+                    <span class="case-desc" style="color: var(--muted); font-size: 0.9375rem;">The highest-rated Google-made app on Google Play, designed for low-vision users.</span>
                 </a>
                 <a class="more-item" href="guided-step.html">
                     <span class="m-name">Guided Step</span>
                     <span class="m-metric">&minus;44% obstacle hits / CHI 2026</span>
-                    <span class="case-desc" style="color: var(--muted); font-size: 0.9375rem;">Pedestrian navigation with blind users, co-designed across three continents.</span>
+                    <span class="case-desc" style="color: var(--muted); font-size: 0.9375rem;">A guide-cane supplement for blind users, supported by extensive research.</span>
                 </a>
             </div>
         </div>
@@ -175,7 +175,7 @@
         <div class="foot-side">
             <nav class="footer-nav" aria-label="Footer">
                 <ul>
-                    <li><a href="work.html">Work</a></li>
+                    <li><a href="work.html">Portfolio</a></li>
                     <li><a href="field-notes.html">Field notes</a></li>
                     <li><a href="services.html">Services</a></li>
                     <li><a href="index.html#about">About</a></li>

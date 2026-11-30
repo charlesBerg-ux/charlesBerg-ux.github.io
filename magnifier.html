@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=20261130">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -29,11 +29,11 @@
             <span class="mark" aria-hidden="true">CB</span>
             <span class="wordmark-text">
                 <span class="wm-name">Charles Berg</span>
-                <span class="wm-sub">Accessibility UX &amp; Co&#8209;Design</span>
+                <span class="wm-sub">Design for everyone</span>
             </span>
         </a>
         <nav class="nav-desktop" aria-label="Primary">
-            <a href="work.html">Work</a>
+            <a href="work.html">Portfolio</a>
             <a href="field-notes.html">Field notes</a>
             <a href="services.html">Services</a>
             <a href="index.html#about">About</a>
@@ -45,7 +45,7 @@
     </div>
     <nav class="nav-mobile" id="nav-mobile" data-nav-mobile aria-label="Primary">
         <ul>
-            <li><a href="work.html">Work</a></li>
+            <li><a href="work.html">Portfolio</a></li>
             <li><a href="field-notes.html">Field notes</a></li>
             <li><a href="services.html">Services</a></li>
             <li><a href="index.html#about">About</a></li>
@@ -57,7 +57,7 @@
 <main id="main" tabindex="-1">
 
     <div class="cs-top wrap">
-        <p class="cs-back"><a href="index.html#work">&larr; Back to work</a></p>
+        <p class="cs-back"><a href="work.html">&larr; Back to portfolio</a></p>
         <button class="motion-toggle" type="button" data-video-toggle-all aria-pressed="false" aria-label="Play animations" hidden>
             <span class="ve-icon" aria-hidden="true"></span>
             <span class="mt-label">Play animations</span>
@@ -76,7 +76,7 @@
             <div class="spec-row"><div class="spec-key">Team</div><div class="spec-val">PM, Engineering, UXR</div></div>
         </div>
 
-        <p class="cs-hook"><b>4.8-star rating.</b> The highest-rated Google-made app on Google Play. 154,000 people use it every month, most at maximum system magnification, holding the phone three inches from their face.</p>
+        <p class="cs-hook"><b>4.8-star rating.</b> The highest-rated Google-made app on Google Play. 154,000 people use it every month.</p>
     </header>
 
     <div class="wrap">
@@ -94,18 +94,18 @@
     <!-- ==================================================== CS BODY -->
     <div class="cs-body wrap">
 
-        <h2><span class="h-num">01 / Challenge</span>The Challenge</h2>
-        <p>Low-vision users read the world through their phone camera. Menus, mail, prescription labels. Pixel's magnifier was makeshift. iPhone had shipped a real one. My job was to ship a better one.</p>
+        <h2>The Challenge</h2>
+        <p>Low-vision users read the world through their phone camera. Menus, mail, prescription labels. My job was to build a magnifier custom-made to the needs of a low-vision individual.</p>
 
-        <h2><span class="h-num">02 / Research</span>Discovery &amp; Research</h2>
-        <p>The insight that mattered came from sitting with users. Low-vision users hold the phone inches from their face, with system magnification at maximum. The screen isn't six inches. It's the size of a wall, and crossing it costs swipes.</p>
+        <h2>Discovery &amp; Research</h2>
+        <p>The major insight from research came while observing low-vision individuals holding the phone inches from their face, with system magnification turned on. Traversing the screen at that scale took time and concentration, so I designed an interface to minimize screen travel.</p>
         <figure class="fig-dark fig-col2">
             <img src="assets/magnifier/extrememag.webp" alt="Screenshot showing extreme screen magnification during a user research session, demonstrating how little of the screen is visible at once" width="558" height="888" loading="lazy">
-            <figcaption><span class="fig-num">Fig. 01</span> — What the screen looks like to a low-vision user with system magnification cranked. The reason every control got clustered at the bottom.</figcaption>
+            <figcaption><span class="fig-num">Fig. 01</span> — What the screen looks like to a low-vision user with system magnification cranked.</figcaption>
         </figure>
 
-        <h2><span class="h-num">03 / Iteration</span>Design &amp; Iteration</h2>
-        <p>After the close-up insight, the design pretty much wrote itself. Spread-out concepts (the Camera-app pattern) failed in testing; every action was a multi-swipe trip across the wall. A tight cluster of controls at the bottom of the screen looked unbalanced in Figma. Held three inches from a face, it was the only layout that worked.</p>
+        <h2>Design &amp; Iteration</h2>
+        <p>After the close-up insight, the design was clear. Spread-out concepts (the Camera-app pattern) failed in testing due to screen travel. Although a tight cluster of controls at the bottom of the screen looked unbalanced in Figma, it was the only layout that worked.</p>
         <figure class="fig-dark fig-col2">
             <img src="assets/magnifier/v1.webp" alt="Original Magnifier app showing Reset Zoom as the primary action, with settings and gallery icons at opposite ends of the bottom bar" width="558" height="1223" loading="lazy">
             <figcaption><span class="fig-num">Fig. 02</span> — "Reset zoom" (a low-frequency action) got the largest, most prominent button. The controls users actually needed didn't.</figcaption>
@@ -129,15 +129,15 @@
             </div>
         </div>
 
-        <h2><span class="h-num">04 / Conviction</span>Designing Against Assumptions</h2>
+        <h2>Designing Against Assumptions</h2>
         <p>The bottom-cluster layout was the right answer. It was not an easy sell internally.</p>
-        <p>Google's design system has opinions: top app bar for overflow, expressive typography, visual curves. Good defaults. But defaults shaped by users who don't hold the phone three inches from their face. At that distance, a button at the top of the screen isn't inconvenient. It's hidden.</p>
-        <p>What moved leadership wasn't a design rationale. It was video. Session recordings of users at maximum system magnification, every UI tap a multi-swipe expedition. After that, the abstract argument went away. The bottom-cluster layout wasn't a deviation from good design. It was what good design looked like for this user.</p>
+        <p>Google's design system has opinions: top app bar for overflow, expressive typography, and visual curves. Unfortunately, when the UI itself is enlarged, a button at the top of the screen is hidden.</p>
+        <p>Convincing design leadership to take this direction took many meetings and multiple videos of session recordings. The bottom-cluster layout was eventually viewed as the most appropriate design for this user.</p>
 
-        <h2><span class="h-num">05 / Live Search</span>Live Search</h2>
-        <p>Solving the layout got low-vision users to the controls. It didn't solve what they were trying to do once they got there.</p>
-        <p>The actual task (scanning a menu, a label, a sign) still meant sweeping the phone line by line. I couldn't reformat the menu. I couldn't reorganize the grocery aisle. I could eliminate the scanning.</p>
-        <p>Live Search: type or say a word, scan with the camera, Magnifier highlights it the moment it lands in the frame. The interaction pattern is YouTube's: familiar, fast on repeated lookups, easy to operate one-handed. Asking users to learn a new search paradigm on top of everything else was off the table.</p>
+        <h2>Live Search</h2>
+        <p>Once we solved the layout, we focused on a feature people could use to help them see the world more clearly: Live Search.</p>
+        <p>Viewing objects (scanning a menu, a label, a sign) still meant sweeping the phone line by line.</p>
+        <p>Live Search solved that problem, offering a person the ability to type or say a word and then scan the environment with the camera. Magnifier highlights the word the moment it lands in the frame. The interaction pattern is based on YouTube's: familiar, fast on repeated lookups, easy to operate one-handed.</p>
         <p>The response was immediate:</p>
         <blockquote class="pullquote">
             <p>"Found it right away. And how easy could that be? That, I mean, that is awesome. That is convenient."</p>
@@ -154,7 +154,7 @@
             <figcaption><span class="fig-num">Fig. 03</span> — Type or say a word. Scan the menu with the camera. Magnifier highlights it the moment it lands in the frame.</figcaption>
         </figure>
 
-        <h2><span class="h-num">06 / Impact</span>Solution &amp; Impact</h2>
+        <h2>Solution &amp; Impact</h2>
         <div class="cs-callout on-dark">
             <span class="label">Result</span>
             <p class="co-big">4.8 Star Rating</p>
@@ -165,8 +165,8 @@
             <cite>Ron Lusk, 5-star Play Store Review</cite>
         </blockquote>
 
-        <h2><span class="h-num">07 / Forward</span>What I'd Take Forward</h2>
-        <p>Magnifier taught me that the most important accessibility research happens before you open Figma. The close-up perspective (watching how users hold the phone) changed the entire design direction. No pattern library review would have surfaced it.</p>
+        <h2>What I'd Take Forward</h2>
+        <p>Magnifier taught me the importance of open-ended research to understand real-world usage. The close-up perspective (watching how users hold the phone) changed the design direction.</p>
         <p>This is the kind of design work I bring to consulting engagements. If you're building products for disabled users or older adults, let's talk.</p>
 
         <p class="svc-link" style="margin-top: var(--s6);"><a href="index.html#contact">Start a conversation &rarr;</a></p>
@@ -208,7 +208,7 @@
         <div class="foot-side">
             <nav class="footer-nav" aria-label="Footer">
                 <ul>
-                    <li><a href="work.html">Work</a></li>
+                    <li><a href="work.html">Portfolio</a></li>
                     <li><a href="field-notes.html">Field notes</a></li>
                     <li><a href="services.html">Services</a></li>
                     <li><a href="index.html#about">About</a></li>

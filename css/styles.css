@@ -412,6 +412,14 @@ main:focus { outline: none; }
 .contact-cta .cc-note a { color: var(--accent-lite); }
 .contact-cta .cc-note a:hover { color: #fff; }
 .contact-cta .cc-note .cd-key { color: var(--on-dark-muted); }
+/* From 620px up, the two contact buttons sit side by side. The email note
+   below them keeps its own full-width row. On phones they stay stacked, so
+   each button stays wide and easy to tap. */
+@media (min-width: 620px) {
+    .contact-cta { flex-direction: row; flex-wrap: wrap; }
+    .contact-cta .btn { width: auto; flex: 1 1 14rem; }
+    .contact-cta .cc-note { flex-basis: 100%; }
+}
 
 /* ---------------------------------------------------------- Spec table ---- */
 /* Instrument-readout data table. Stacks on mobile. */
@@ -959,6 +967,11 @@ a.fn-card:hover .fn-title { color: var(--accent); }
 .fn-meta .fn-go { color: var(--ink); }
 a.fn-card:hover .fn-meta .fn-go { color: var(--accent); }
 .fn-card.is-upcoming { background: transparent; border-style: dashed; }
+/* A card with no image or cover panel: the text takes the full width. */
+.fn-card.no-media, .fn-card.no-media:nth-child(even) { grid-template-columns: 1fr; }
+.fn-card.no-media .fn-body { grid-column: auto; grid-row: auto; }
+/* The tools or systems an essay covers, shown under the description. */
+.fn-tools { font-family: var(--mono); font-size: var(--label); line-height: 1.5; letter-spacing: 0.02em; color: var(--muted); }
 .fn-card.is-upcoming .fn-title, .fn-card.is-upcoming .fn-dek { color: var(--muted); }
 /* Typographic cover for text-only field notes (essays with no photo/illustration).
    Sits inside .fn-media, so it inherits the dark panel background. */
@@ -1031,3 +1044,13 @@ a.fn-card:hover .fn-meta .fn-go { color: var(--accent); }
 .op-rate { margin-top: var(--s4); border-left: 3px solid var(--accent); padding-left: var(--s4); max-width: var(--cs-text); }
 .op-rate .r-val { font-family: var(--mono); font-size: 1.25rem; font-weight: 600; margin-top: 0; }
 .op-rate p + p { margin-top: var(--s2); color: var(--muted); }
+
+/* -------------------------------------------- One-column section header --- */
+/* Add "sec-head-stack" next to "sec-head" to keep the title and the lead in one
+   column on wide screens too, with the lead under the title and no divider.
+   Used by the Field notes section on the Work page. */
+@media (min-width: 900px) {
+    .sec-head.sec-head-stack .section-title,
+    .sec-head.sec-head-stack .section-lead { grid-column: 1 / -1; }
+    .sec-head.sec-head-stack .section-lead { border-left: 0; padding-left: 0; }
+}
