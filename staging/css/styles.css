@@ -412,6 +412,14 @@ main:focus { outline: none; }
 .contact-cta .cc-note a { color: var(--accent-lite); }
 .contact-cta .cc-note a:hover { color: #fff; }
 .contact-cta .cc-note .cd-key { color: var(--on-dark-muted); }
+/* From 620px up, the two contact buttons sit side by side. The email note
+   below them keeps its own full-width row. On phones they stay stacked, so
+   each button stays wide and easy to tap. */
+@media (min-width: 620px) {
+    .contact-cta { flex-direction: row; flex-wrap: wrap; }
+    .contact-cta .btn { width: auto; flex: 1 1 14rem; }
+    .contact-cta .cc-note { flex-basis: 100%; }
+}
 
 /* ---------------------------------------------------------- Spec table ---- */
 /* Instrument-readout data table. Stacks on mobile. */
